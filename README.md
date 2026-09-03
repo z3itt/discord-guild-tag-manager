@@ -1,56 +1,52 @@
-# 🏷️ Guild Tag Bot
+# Guild Tag Manager
 
-A comprehensive Discord bot designed to manage and track clan/guild tags within your server. Built with Discord.js and KynuxDB, it provides both Slash Commands and Prefix Commands for maximum flexibility.
+Discord bot for tracking clan or guild tags in member display names. Hybrid slash and prefix commands, backed by KynuxDB.
 
-## 📖 Overview
+| | |
+|---|---|
+| **Language** | JavaScript (Node.js) |
+| **Entry point** | `clan.js` |
 
-The **Guild Tag Bot** offers a robust system for keeping track of members sporting your community's official tag. Whether you are running an esports team, a gaming clan, or a tight-knit community, this bot helps you monitor member participation, update roles, and track tag-related statistics effortlessly.
+## Highlights
 
-## ✨ Features
+- Slash (`/`) and prefix (`!`) command support
+- Persistent storage with `@kynuxcloud/kynuxdb`
+- Tag usage statistics for your community
+- Configuration through `.env`
 
-- **Hybrid Command System:** Supports both modern Slash Commands (`/`) and traditional Prefix Commands (`!`).
-- **Database Integration:** Utilizes `@kynuxcloud/kynuxdb` for reliable data storage and tracking.
-- **Dynamic Event Handling:** Modular structure for handling Discord events cleanly.
-- **Statistics Tracking:** View detailed statistics about tag usage across your server.
-- **Easy Configuration:** Managed entirely through `.env` for secure credential handling.
+## Getting started
 
-## 🛠️ Commands & Usage
+```bash
+git clone https://github.com/z3itt/discord-guild-tag-manager.git
+cd discord-guild-tag-manager
+npm install
+```
+
+Create `.env`:
+
+```env
+BOT_TOKEN=your_discord_bot_token
+CLIENT_ID=your_bot_client_id
+GUILD_ID=your_development_guild_id
+PREFIX=!
+```
+
+Run:
+
+```bash
+node clan.js
+```
+
+## Commands
 
 | Command | Type | Description |
-|---|---|---|
-| `/baslat` | Slash | Initializes the tag tracking system for the server. |
-| `/stats` | Slash | Displays statistics regarding tag usage and members. |
-| `!baslat` | Prefix | Same as `/baslat` but via text prefix. |
-| `!stats` | Prefix | Same as `/stats` but via text prefix. |
+|---------|------|-------------|
+| `/baslat` | Slash | Start tag tracking |
+| `/stats` | Slash | Show tag statistics |
+| `!baslat` | Prefix | Same as `/baslat` |
+| `!stats` | Prefix | Same as `/stats` |
 
-*(Prefix is customizable via the `.env` file)*
+## Contact
 
-## 🚀 Installation & Setup
-
-1. **Clone the repository and navigate to the project directory:**
-   ```bash
-   cd "guild tag"
-   ```
-
-2. **Install the dependencies:**
-   *(Ensure you have Node.js v16.9.0 or higher installed)*
-   ```bash
-   npm install
-   ```
-
-3. **Configure Environment Variables:**
-   Create or edit the `.env` file in the root directory:
-   ```env
-   BOT_TOKEN=your_discord_bot_token_here
-   CLIENT_ID=your_bot_client_id
-   GUILD_ID=your_development_guild_id
-   PREFIX=!
-   ```
-
-4. **Run the bot:**
-   ```bash
-   node clan.js
-   ```
-
----
-Developed by z3itt
+- **Author:** [z3itt](https://github.com/z3itt)
+- **Email:** info@z3itt.com
